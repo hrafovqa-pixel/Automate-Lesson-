@@ -1,2 +1,6 @@
 .idea
 git command
+list_functions.py
+dict_functions.py
+set_functions.py
+tuple_functions.py
